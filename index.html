@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>W-SafeLink – Smart Women Safety & Emergency Alert Network</title>
+    <meta
+      name="description"
+      content="W-SafeLink is a women safety-first emergency alert app. Shake your phone to instantly send HELP ME alerts with location, audio, and video to nearby responders and emergency contacts."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8v+8IH7D3Sp6A5L8l9f0R8X2xP4YfZQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="#top" class="brand">W-SafeLink</a>
+        <button class="menu-toggle" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#solution">Solution</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#live-alert">Live Alert</a></li>
+          <li><a href="#preview">Preview</a></li>
+          <li><a href="#cta" class="nav-cta">Download</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Women Safety First Platform</p>
+            <h1>W-SafeLink</h1>
+            <p class="tagline">Your Safety. One Shake Away.</p>
+            <p class="subtitle">
+              Instant emergency alerts with location, audio, and video – even when
+              you're in danger.
+            </p>
+            <div class="hero-actions">
+              <a href="#cta" class="btn btn-primary pulse">Get Started</a>
+              <a href="#preview" class="btn btn-secondary">Watch Demo</a>
+            </div>
+          </div>
+          <div class="hero-panel reveal">
+            <div class="alert-card">
+              <span class="status-dot"></span>
+              <h3>Emergency Mode Triggered</h3>
+              <p>HELP ME – I am in danger</p>
+              <ul>
+                <li><i class="fa-solid fa-location-dot"></i> GPS Shared Live</li>
+                <li><i class="fa-solid fa-microphone"></i> 10s Audio Captured</li>
+                <li><i class="fa-solid fa-video"></i> Video Evidence Saved</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section">
+        <div class="container reveal">
+          <h2>The Problem We Must Solve</h2>
+          <p>
+            In dangerous moments, many women do not have enough time or freedom to
+            unlock a phone and place a call. Emergency response delays can turn
+            critical situations into life-threatening ones.
+          </p>
+          <p>
+            Traditional safety methods often miss one vital element: immediate help
+            from nearby people who can act within minutes.
+          </p>
+        </div>
+      </section>
+
+      <section id="solution" class="section alt-bg">
+        <div class="container reveal">
+          <h2>Our Safety-First Solution</h2>
+          <div class="solution-list">
+            <div><i class="fa-solid fa-mobile-screen-button"></i> Shake phone to trigger instant emergency alert</div>
+            <div><i class="fa-solid fa-triangle-exclamation"></i> Auto-sends “HELP ME” message</div>
+            <div><i class="fa-solid fa-map-location-dot"></i> Shares real-time GPS location</div>
+            <div><i class="fa-solid fa-camera"></i> Captures audio and video evidence</div>
+            <div><i class="fa-solid fa-people-group"></i> Notifies nearby users within a 5–10 km radius</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="reveal">Core Features</h2>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><i class="fa-solid fa-shake"></i><h3>Shake-to-Alert System</h3><p>Trigger emergency mode instantly without navigating menus.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-location-crosshairs"></i><h3>Real-time Location</h3><p>Continuously shares your position for faster rescue support.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-photo-film"></i><h3>10s Audio & Video Capture</h3><p>Collects critical evidence during the emergency trigger.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-earth-asia"></i><h3>Nearby User Alerts</h3><p>Broadcasts alerts to users in a 5–10 km radius for quick help.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-bell"></i><h3>Instant Notifications</h3><p>Responders receive urgent alerts with one-tap response options.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-address-book"></i><h3>Emergency Contacts</h3><p>Automatically alerts trusted contacts alongside nearby responders.</p></article>
+          </div>
+
+          <h3 class="sub-heading reveal">Secondary Disaster Communication Features</h3>
+          <div class="feature-grid secondary">
+            <article class="feature-card reveal"><i class="fa-solid fa-tower-cell"></i><h3>Offline Messaging</h3><p>Share emergency status even when internet connectivity fails.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-network-wired"></i><h3>Mesh Networking</h3><p>Uses Bluetooth/Wi-Fi mesh to route local critical messages.</p></article>
+            <article class="feature-card reveal"><i class="fa-solid fa-satellite-dish"></i><h3>LoRa Support</h3><p>Optional long-range emergency communication during disasters.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section alt-bg">
+        <div class="container">
+          <h2 class="reveal">How It Works</h2>
+          <ol class="steps">
+            <li class="reveal"><span>1</span>Shake your phone</li>
+            <li class="reveal"><span>2</span>Emergency mode activates instantly</li>
+            <li class="reveal"><span>3</span>Audio + video + location captured</li>
+            <li class="reveal"><span>4</span>Alert sent to nearby users and contacts</li>
+            <li class="reveal"><span>5</span>People respond and help in real time</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="live-alert" class="section">
+        <div class="container live-alert-grid">
+          <div class="reveal">
+            <h2>Live Alert System (5–10 km Radius)</h2>
+            <p>
+              When danger is detected, users within a 5–10 km radius receive an
+              urgent notification with the HELP ME message, live location, and
+              audio/video preview.
+            </p>
+            <p>
+              Nearby volunteers can respond immediately, navigate to the victim, and
+              coordinate with emergency contacts.
+            </p>
+          </div>
+          <div class="radius-card reveal">
+            <div class="radius-circle"></div>
+            <p><strong>Alert Radius:</strong> 5–10 km</p>
+            <p><strong>Message:</strong> “HELP ME – I am in danger”</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="disaster" class="section alt-bg">
+        <div class="container reveal">
+          <h2>Disaster Mode (Secondary)</h2>
+          <p>
+            During floods, earthquakes, or network outages, W-SafeLink can switch to
+            disaster mode using mesh links (Bluetooth/Wi-Fi) and LoRa-based long-range
+            signaling to keep emergency communication alive.
+          </p>
+        </div>
+      </section>
+
+      <section id="use-cases" class="section">
+        <div class="container reveal">
+          <h2>Use Cases</h2>
+          <div class="chips">
+            <span>Women Safety</span><span>Night Travel</span><span>College Students</span>
+            <span>Emergency Situations</span><span>Disaster Conditions</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="preview" class="section alt-bg">
+        <div class="container">
+          <h2 class="reveal">App Preview</h2>
+          <div class="mockup-grid">
+            <div class="mockup reveal"><h3>Home Screen</h3><p>Emergency button + shake trigger status.</p></div>
+            <div class="mockup reveal"><h3>Alert Screen</h3><p>Active HELP ME transmission with timer.</p></div>
+            <div class="mockup reveal"><h3>Responder Map</h3><p>Nearby responders and 5–10 km radius view.</p></div>
+            <div class="mockup reveal"><h3>Notification Screen</h3><p>Incoming alert with quick response controls.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta" class="section cta">
+        <div class="container reveal">
+          <h2>Join the W-SafeLink Safety Network</h2>
+          <p>Protect women, respond faster, and build safer communities together.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary">Download App</a>
+            <a href="#" class="btn btn-secondary">Join as Volunteer</a>
+            <a href="#" class="btn btn-secondary">Enable Notifications</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 W-SafeLink. Women Safety Comes First.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
